@@ -89,7 +89,7 @@ const initGame = (button, clickedLetter) => {
         });
     } else {
         wrongGuessCount++;
-        hangmanImage.src = `images/hangman-${wrongGuessCount}.svg`;
+        hangmanImage.src = `assets/svg/hangman-${wrongGuessCount}.svg`;
     }
     
     button.disabled = true;
@@ -121,7 +121,8 @@ function adjustAllSizes() {
     const letters = currentWord.replace(/\s/g, "").length;
     
     let fontSize = 2.8;
-    if (letters > 15) fontSize = 1.4;
+    if (letters > 21) fontSize = 1.0;
+    else if (letters > 15) fontSize = 1.4;
     else if (letters > 10) fontSize = 1.8;
     else if (letters > 6) fontSize = 2.2;
     wordDisplay.style.fontSize = `${fontSize}rem`;
@@ -132,7 +133,7 @@ function adjustAllSizes() {
     if (modal) {
         modal.style.width = "fit-content";
         modal.style.height = "fit-content";
-        modal.style.maxWidth = "90vw";
+        modal.style.maxWidth = "10vw";
     }
 }
 
