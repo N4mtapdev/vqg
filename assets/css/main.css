@@ -32,25 +32,6 @@ body {
     overflow: hidden;
 }
 
-.hangman-box {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
-
-.hangman-box img {
-    width: 100%;
-    max-width: 230px;
-    height: auto;
-}
-
-.hangman-box h1 {
-    font-size: 1.35rem;
-    margin-top: 10px;
-    text-align: center;
-    text-transform: uppercase;
-}
-
 .word-display {
     display: flex;
     gap: 8px;

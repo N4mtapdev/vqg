@@ -18,7 +18,7 @@ const resetGame = () => {
     clearInterval(timer);
     correctLetters = [];
     wrongGuessCount = 0;
-    hangmanImage.src = `images/hangman-${wrongGuessCount}.svg`;
+
     guessesText.innerText = `${wrongGuessCount} / ${maxGuesses}`;
     keyboardDiv.querySelectorAll("button").forEach(btn => btn.disabled = false);
     wordDisplay.innerHTML = currentWord.split("").map(ch =>
@@ -89,7 +89,6 @@ const initGame = (button, clickedLetter) => {
         });
     } else {
         wrongGuessCount++;
-        hangmanImage.src = `assets/svg/hangman-${wrongGuessCount}.svg`;
     }
     
     button.disabled = true;
@@ -133,7 +132,7 @@ function adjustAllSizes() {
     if (modal) {
         modal.style.width = "fit-content";
         modal.style.height = "fit-content";
-        modal.style.maxWidth = "10vw";
+        modal.style.maxWidth = "90vw";
     }
 }
 
