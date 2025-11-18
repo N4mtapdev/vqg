@@ -33,9 +33,9 @@ const wordList = [
     { id: 32, word: 'Bún Lòng', hint: '[Ẩm Thực] Món bún có nước dùng đậm đà, được ăn kèm với các bộ phận nội tạng của con lợn.', image: 'assets/hintimg/bunlong.jpeg' },
     { id: 33, word: 'Bún Tôm Thịt', hint: '[Ẩm Thực] Món bún có sự kết hợp của tôm luộc và lát thịt lợn luộc, thường trộn với nước mắm chua ngọt.', image: 'assets/hintimg/buntomthit.jpeg' },
     { id: 34, word: 'Bún Ếch', hint: '[Ẩm Thực] Món bún có thịt của một loài lưỡng cư thường sống ở đồng ruộng, có vị ngọt và dai.', image: 'assets/hintimg/bunech.jpeg' },
-    { id: 35, word: '', hint: '', image: 'assets/hintimg/' },
-    { id: 36, word: '', hint: '', image: 'assets/hintimg/' },
+    { id: 35, word: 'Bún Khô Xào', hint: '[Ẩm Thực] Món bún mà sợi bún được trộn với các loại thịt, hải sản và rau, chứ không có nước dùng.', image: 'assets/hintimg/bunkhoxao.jpeg' },
+    { id: 36, word: 'Bún Trộn Mắm Nêm', hint: '[Ẩm Thực] Món bún được trộn với các loại rau thịt và một loại nước chấm lên men đậm đà, nặng mùi đặc trưng.', image: 'assets/hintimg/buntronmamnem.jpeg' },
 
 ];
 
-// Cấu trúc word list { word: '', hint: '', image: 'assets/hintimg/.jpeg' },
+// Cấu trúc word list { id: , word: '', hint: '', image: 'assets/hintimg/.jpeg' },

@@ -43,7 +43,7 @@ function updateHintImage() {
     let hintBox = document.querySelector(".hint-image-box .hint-placeholder");
     if (!hintBox) return;
     hintBox.innerHTML = currentImage ?
-        `<img src="${currentImage}" alt="Hình gợi ý">` :
+        `<img src="${currentImage}">` :
         `<p style="font-size:0.85rem; color:#777;">Không có hình gợi ý</p>`;
 }
 
