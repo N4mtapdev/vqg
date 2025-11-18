@@ -51,7 +51,7 @@ const gameOver = (isVictory) => {
     clearInterval(timer);
     setTimeout(() => {
         const modalText = isVictory ? `Bạn đã đoán đúng:` : `Từ đúng là:`;
-        gameModal.querySelector("img").src = `images/${isVictory ? "victory" : "lost"}.gif`;
+        gameModal.querySelector("img").src = `assets/gif/${isVictory ? "victory" : "lost"}.gif`;
         gameModal.querySelector("h4").innerText = isVictory ? "Chiến thắng!" : "Thua rồi!";
         gameModal.querySelector("p").innerHTML = `${modalText} <b>${currentWord}</b>`;
         gameModal.classList.add("show");

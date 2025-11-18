@@ -31,7 +31,7 @@ const wordList = [
     { word: 'bún măng vịt', hint: '[Ẩm Thực] Món bún có thịt vịt, thường ăn kèm với nước chấm gừng và một loại rau củ khô từ cây tre.', image: 'assets/hintimg/bunmangvit.jpeg' },
     { word: 'bún bò giò chả', hint: '[Ẩm Thực] Món bún phổ biến, có nước dùng bò, kết hợp với thịt chân lợn và chả lụa.', image: 'assets/hintimg/bunbogiocha.jpeg' },
     { word: 'bún lòng', hint: '[Ẩm Thực] Món bún có nước dùng đậm đà, được ăn kèm với các bộ phận nội tạng của con lợn.', image: 'assets/hintimg/bunlong.jpeg' },
-    { word: '', hint: '', image: 'assets/hintimg/buntomthit.jpeg' },
+    { word: 'bún tôm thịt', hint: '[Ẩm Thực] Món bún có sự kết hợp của tôm luộc và lát thịt lợn luộc, thường trộn với nước mắm chua ngọt.', image: 'assets/hintimg/buntomthit.jpeg' },
     { word: '', hint: '', image: 'assets/hintimg/bunech.jpeg' },
     { word: '', hint: '', image: 'assets/hintimg/' },
     { word: '', hint: '', image: 'assets/hintimg/' },
