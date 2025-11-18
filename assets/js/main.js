@@ -31,10 +31,10 @@ const resetGame = () => {
 };
 
 const getRandomWord = () => {
-    const { word, hint, image } = wordList[Math.floor(Math.random() * wordList.length)];
+    const { id, word, hint, image } = wordList[Math.floor(Math.random() * wordList.length)];
     currentWord = word.toLowerCase();
     currentImage = image;
-    console.log(word,"|",image);
+    console.log("ID:",id,"| Từ khóa:",word,"\n– Link ảnh:",image,"–");
     document.querySelector(".hint-text b").innerText = hint;
     resetGame();
 };
