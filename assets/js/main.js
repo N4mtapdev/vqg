@@ -102,8 +102,8 @@ const initGame = (button, clickedLetter) => {
 };
 
 const vietnameseLetters = [
-    "A", "Ă", "Â", "B", "C", "D", "Đ", "E", "Ê", "G", "H", "I", "K", "L", "M", "N",
-    "O", "Ô", "Ơ", "P", "Q", "R", "S", "T", "U", "Ư", "V", "X", "Y"
+    "A", "B", "C", "D", "E", "G", "H", "I", "K", "L", "M", "N",
+    "O", "P", "Q", "R", "S", "T", "U", "V", "X", "Y"
 ];
 
 keyboardDiv.innerHTML = "";
